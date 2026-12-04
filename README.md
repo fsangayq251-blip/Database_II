@@ -1,0 +1,19 @@
+
+# Repositorio Base de Datos
+
+Este repositorio contiene el manejo de creación de bases de datos en SQL Server 2025.
+
+## Lenguaje
+
+1. Lenguaje de Definición de Datos (DDL)
+
+2. Lenguaje de Manipulación de Datos (DML)
+
+3. Transact-SQL
+
+4. Lenguaje de Control de Datos (DCL)
+
+# Autor
+
+© Fredi Sangay
+
